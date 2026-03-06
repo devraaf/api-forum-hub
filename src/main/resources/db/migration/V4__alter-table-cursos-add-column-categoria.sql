@@ -1,0 +1,1 @@
+alter table cursos add column categoria varchar(100);
